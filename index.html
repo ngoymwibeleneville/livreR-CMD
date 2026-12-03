@@ -1,1 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>R CMD check : 0 erreur, 0 avertissement, 0 remarque - Neville NGOY</title>
+    <!-- Importation de la police Roboto pour un rendu moderne -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Réinitialisation de base */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
 
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #f0f2f5; /* Gris très clair pour le fond de la page */
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        /* Conteneur principal simulant la couverture */
+        .cover-container {
+            background-color: #1a3245; /* Bleu nuit de votre couverture */
+            width: 100%;
+            max-width: 600px; /* Taille maximale sur grand écran */
+            padding: 40px 30px 50px 30px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2); /* Ombre élégante */
+            border-radius: 8px;
+            position: relative;
+        }
+
+        /* En-tête (Petit texte en haut) */
+        .header-subtitle {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: #a0b3c6;
+            margin-bottom: 60px;
+        }
+
+        /* Titre principal */
+        .main-title {
+            font-size: 2.2rem;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 30px;
+        }
+
+        /* Ligne de séparation */
+        .divider {
+            height: 4px;
+            background-color: #4a8bc2; /* Bleu plus clair de la ligne sur votre image */
+            width: 100%;
+            margin-bottom: 30px;
+            border-radius: 2px;
+        }
+
+        /* Sous-titre */
+        .subtitle {
+            font-size: 0.95rem;
+            font-weight: 300;
+            line-height: 1.5;
+            color: #cbd8e5;
+            margin-bottom: 80px;
+        }
+
+        /* Section Auteur et Version */
+        .author-section {
+            margin-bottom: 40px;
+        }
+
+        .author-name {
+            font-size: 1.2rem;
+            font-weight: 500;
+            margin-bottom: 8px;
+        }
+
+        .version-info {
+            font-size: 0.85rem;
+            color: #a0b3c6;
+            line-height: 1.6;
+        }
+
+        /* Version de référence (en bas) */
+        .reference {
+            font-size: 0.75rem;
+            color: #7a94ad;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* Adaptation pour les très petits écrans */
+        @media (max-width: 400px) {
+            .main-title { font-size: 1.8rem; }
+            .cover-container { padding: 30px 20px; }
+            .header-subtitle { margin-bottom: 40px; }
+            .subtitle { margin-bottom: 50px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="cover-container">
+        <!-- En-tête -->
+        <div class="header-subtitle">
+            Manuel de référence &middot; Développement de packages R
+        </div>
+
+        <!-- Titre -->
+        <h1 class="main-title">
+            R CMD check :<br>
+            0 erreur, 0 avertissement,<br>
+            0 remarque
+        </h1>
+
+        <!-- Ligne bleue -->
+        <div class="divider"></div>
+
+        <!-- Sous-titre -->
+        <p class="subtitle">
+            Théorie, bonnes pratiques du développeur de packages et exemples prêts à l'emploi en programmation S4
+        </p>
+
+        <!-- Auteur et version -->
+        <div class="author-section">
+            <div class="author-name">Neville NGOY</div>
+            <div class="version-info">
+                V1.0 Révision 1<br>
+                Janvier 2027
+            </div>
+        </div>
+
+        <!-- Mention de version technique -->
+        <div class="reference">
+            Version de référence : R 4.4 / 4.5, roxygen2 7.3, testthat 3e
+        </div>
+    </div>
+
+</body>
+</html>
