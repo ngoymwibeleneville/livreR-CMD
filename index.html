@@ -4,11 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>R CMD check : 0 erreur, 0 avertissement, 0 remarque - Neville NGOY</title>
-    <!-- Importation de la police Roboto pour un rendu moderne -->
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
     
     <style>
-        /* Réinitialisation de base */
         * {
             box-sizing: border-box;
             margin: 0;
@@ -17,133 +15,194 @@
 
         body {
             font-family: 'Roboto', sans-serif;
-            background-color: #f0f2f5; /* Gris très clair pour le fond de la page */
+            background-color: #f0f2f5;
+            color: #333; /* Texte sombre pour la lisibilité des résumés */
+            line-height: 1.6;
+        }
+
+        /* --- SECTION COUVERTURE --- */
+        .cover {
+            background-color: #1a3245;
             color: #ffffff;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            min-height: 100vh;
-            padding: 20px;
+            padding: 60px 30px;
+            text-align: left;
         }
 
-        /* Conteneur principal simulant la couverture */
-        .cover-container {
-            background-color: #1a3245; /* Bleu nuit de votre couverture */
-            width: 100%;
-            max-width: 600px; /* Taille maximale sur grand écran */
-            padding: 40px 30px 50px 30px;
-            box-shadow: 0 15px 35px rgba(0,0,0,0.2); /* Ombre élégante */
-            border-radius: 8px;
-            position: relative;
+        .cover-content {
+            max-width: 800px;
+            margin: 0 auto;
         }
 
-        /* En-tête (Petit texte en haut) */
         .header-subtitle {
-            font-size: 0.75rem;
+            font-size: 0.8rem;
             text-transform: uppercase;
             letter-spacing: 1.5px;
             color: #a0b3c6;
-            margin-bottom: 60px;
+            margin-bottom: 50px;
         }
 
-        /* Titre principal */
         .main-title {
-            font-size: 2.2rem;
+            font-size: 2.5rem;
             font-weight: 700;
             line-height: 1.2;
             margin-bottom: 30px;
         }
 
-        /* Ligne de séparation */
         .divider {
             height: 4px;
-            background-color: #4a8bc2; /* Bleu plus clair de la ligne sur votre image */
+            background-color: #4a8bc2;
             width: 100%;
             margin-bottom: 30px;
             border-radius: 2px;
         }
 
-        /* Sous-titre */
         .subtitle {
-            font-size: 0.95rem;
+            font-size: 1.1rem;
             font-weight: 300;
-            line-height: 1.5;
             color: #cbd8e5;
-            margin-bottom: 80px;
-        }
-
-        /* Section Auteur et Version */
-        .author-section {
-            margin-bottom: 40px;
+            margin-bottom: 60px;
         }
 
         .author-name {
-            font-size: 1.2rem;
+            font-size: 1.3rem;
             font-weight: 500;
             margin-bottom: 8px;
         }
 
-        .version-info {
-            font-size: 0.85rem;
+        .version-info, .reference {
+            font-size: 0.9rem;
             color: #a0b3c6;
-            line-height: 1.6;
         }
 
-        /* Version de référence (en bas) */
         .reference {
-            font-size: 0.75rem;
-            color: #7a94ad;
-            margin-top: 30px;
+            margin-top: 50px;
             padding-top: 20px;
             border-top: 1px solid rgba(255, 255, 255, 0.1);
         }
 
-        /* Adaptation pour les très petits écrans */
-        @media (max-width: 400px) {
+        /* --- SECTION TABLE DES MATIÈRES --- */
+        .toc-section {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .toc-title {
+            font-size: 1.8rem;
+            color: #1a3245;
+            margin-bottom: 30px;
+            text-align: center;
+            font-weight: 700;
+        }
+
+        .chapter-card {
+            background-color: #ffffff;
+            border-radius: 8px;
+            padding: 25px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border-left: 5px solid #4a8bc2;
+        }
+
+        .chapter-title {
+            font-size: 1.2rem;
+            color: #1a3245;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .chapter-summary {
+            font-size: 0.95rem;
+            color: #555;
+            text-align: justify;
+        }
+
+        /* Adaptation mobile */
+        @media (max-width: 600px) {
             .main-title { font-size: 1.8rem; }
-            .cover-container { padding: 30px 20px; }
-            .header-subtitle { margin-bottom: 40px; }
-            .subtitle { margin-bottom: 50px; }
+            .cover { padding: 40px 20px; }
+            .chapter-card { padding: 20px; }
+            .toc-title { font-size: 1.5rem; }
         }
     </style>
 </head>
 <body>
 
-    <div class="cover-container">
-        <!-- En-tête -->
-        <div class="header-subtitle">
-            Manuel de référence &middot; Développement de packages R
-        </div>
+    <!-- COUVERTURE DU LIVRE -->
+    <header class="cover">
+        <div class="cover-content">
+            <div class="header-subtitle">
+                Manuel de référence &middot; Développement de packages R
+            </div>
 
-        <!-- Titre -->
-        <h1 class="main-title">
-            R CMD check :<br>
-            0 erreur, 0 avertissement,<br>
-            0 remarque
-        </h1>
+            <h1 class="main-title">
+                R CMD check :<br>
+                0 erreur, 0 avertissement,<br>
+                0 remarque
+            </h1>
 
-        <!-- Ligne bleue -->
-        <div class="divider"></div>
+            <div class="divider"></div>
 
-        <!-- Sous-titre -->
-        <p class="subtitle">
-            Théorie, bonnes pratiques du développeur de packages et exemples prêts à l'emploi en programmation S4
-        </p>
+            <p class="subtitle">
+                Théorie, bonnes pratiques du développeur de packages et exemples prêts à l'emploi en programmation S4
+            </p>
 
-        <!-- Auteur et version -->
-        <div class="author-section">
             <div class="author-name">Neville NGOY</div>
             <div class="version-info">
-                V1.0 Révision 1<br>
-                Janvier 2027
+                V1.0 Révision 1 &middot; Janvier 2027
+            </div>
+
+            <div class="reference">
+                Version de référence : R 4.4 / 4.5, roxygen2 7.3, testthat 3e
             </div>
         </div>
+    </header>
 
-        <!-- Mention de version technique -->
-        <div class="reference">
-            Version de référence : R 4.4 / 4.5, roxygen2 7.3, testthat 3e
+    <!-- RÉSUMÉS DES CHAPITRES -->
+    <main class="toc-section">
+        <h2 class="toc-title">Table des matières & Résumés</h2>
+
+        <div class="chapter-card">
+            <h3 class="chapter-title">1. Fondements : histoire, modularité, qualité et reproductibilité</h3>
+            <p class="chapter-summary">Ce chapitre explore les origines du langage S et l'évolution vers le dépôt CRAN. Il explique pourquoi le package est l'unité de base de la modularité en R et pose les jalons de la qualité logicielle. Une attention particulière est portée à la reproductibilité et à la science ouverte, établissant la philosophie derrière l'outil "check".</p>
         </div>
-    </div>
+
+        <div class="chapter-card">
+            <h3 class="chapter-title">2. Anatomie d'un package et outils du développeur</h3>
+            <p class="chapter-summary">Une plongée technique dans la structure d'un package R. Le chapitre détaille l'environnement de développement, le rôle crucial du fichier DESCRIPTION (métadonnées), ainsi que la gestion de l'espace de noms (NAMESPACE) via l'outil roxygen2. Il prépare le terrain pour comprendre ce que "R CMD check" vérifie concrètement.</p>
+        </div>
+
+        <div class="chapter-card">
+            <h3 class="chapter-title">3. La programmation orientée objet et le système S4</h3>
+            <p class="chapter-summary">Introduction aux principes de la programmation orientée objet (POO) appliqués à R. Le chapitre se concentre ensuite sur le système S4, ses règles de validation strictes, et les mécanismes internes qui sont souvent source d'erreurs ou d'avertissements lors du check.</p>
+        </div>
+
+        <div class="chapter-card">
+            <h3 class="chapter-title">4. Un package S4 complet</h3>
+            <p class="chapter-summary">Passage à la pratique ! Ce chapitre propose un package S4 complet et prêt à être copié, servant de modèle. Il introduit également les "patrons de conception" (design patterns) adaptés à S4 pour structurer son code de manière professionnelle et maintenable.</p>
+        </div>
+
+        <div class="chapter-card">
+            <h3 class="chapter-title">5. Documenter, écrire et tester</h3>
+            <p class="chapter-summary">Le cœur du développement de qualité. Il couvre la création de documentation avec roxygen2, l'écriture de code lisible, robuste et conforme au check. La théorie et la pratique des tests logiciels sont abordées avec testthat. Le chapitre détaille aussi le pipeline de vérification étape par étape, avec un dictionnaire des messages d'erreur fréquents et des cas concrets pour atteindre le 0/0/0.</p>
+        </div>
+
+        <div class="chapter-card">
+            <h3 class="chapter-title">6. Dépendances, portabilité, validation et distribution</h3>
+            <p class="chapter-summary">Ce chapitre traite de la gestion des dépendances et du cycle de vie du package. Il aborde la portabilité (notamment pour le code compilé C/C++), la validation sur différents environnements, et fournit une checklist finale pour la soumission à CRAN. L'écosystème de distribution (CRAN, Bioconductor) et les aspects légaux (licences) sont également couverts.</p>
+        </div>
+
+        <div class="chapter-card">
+            <h3 class="chapter-title">7. Le génie logiciel appliqué aux packages R</h3>
+            <p class="chapter-summary">Ce chapitre propose une véritable méthode de travail pour le développeur R, basée sur le génie logiciel. Il présente "la méthode des cinq boucles" (saisie, validation locale, intégration continue, version, maintenance) pour structurer le développement, gérer la dette technique et assurer la collaboration, seul ou en équipe.</p>
+        </div>
+
+        <div class="chapter-card">
+            <h3 class="chapter-title">8. Soumettre un package à CRAN : conditions, politique et procédure</h3>
+            <p class="chapter-summary">Le guide ultime pour la publication. Ce chapitre décrypte les règles strictes du dépôt CRAN (propriété intellectuelle, portabilité, sobriété, comportement). Il détaille pas à pas la procédure de soumission, la gestion des remarques des mainteneurs, et comment réagir en cas de refus ou de désaccord.</p>
+        </div>
+
+    </main>
 
 </body>
 </html>
